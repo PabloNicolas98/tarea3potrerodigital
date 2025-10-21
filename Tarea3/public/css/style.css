@@ -1,0 +1,44 @@
+* {
+    background-color: rgb(242, 226, 223);
+    font-family: sans-serif;
+}
+
+h1 {
+font-size: 80px;
+color: rgb(205, 92, 92);
+}
+
+h2 {
+    font-size: 30px;
+    color: rgb(178, 34, 34);
+}
+
+p {
+    font-size: 25px;
+}
+
+img {
+    width: 500px;
+    height: 250px;
+}
+
+ul li {
+    color: rgb(7, 7, 7);
+    font-size: 15px;
+}
+
+ol li {
+    color: rgb(7, 7, 7);
+    font-size: 15px;
+}
+
+.ingredientes {
+    color: rgb(178, 34, 34);
+    font-size: 25px;
+}
+
+.pasos {
+    color: rgb(178, 34, 34);
+    font-size: 25px;
+}
+
